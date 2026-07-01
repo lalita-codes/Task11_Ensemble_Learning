@@ -1,0 +1,7 @@
+model,accuracy
+Logistic,0.7987
+Decision Tree,0.9805
+Random Forest,0.9805
+XGBoost,0.9675
+Voting,0.9805
+Stacking,0.9805

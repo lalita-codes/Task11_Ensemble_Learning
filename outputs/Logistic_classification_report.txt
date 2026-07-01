@@ -1,0 +1,11 @@
+Model: Logistic
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.87      0.69      0.77        75
+           1       0.76      0.90      0.82        79
+
+    accuracy                           0.80       154
+   macro avg       0.81      0.80      0.80       154
+weighted avg       0.81      0.80      0.80       154

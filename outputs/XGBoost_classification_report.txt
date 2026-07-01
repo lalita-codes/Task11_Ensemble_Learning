@@ -1,0 +1,11 @@
+Model: XGBoost
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.96      0.97      0.97        75
+           1       0.97      0.96      0.97        79
+
+    accuracy                           0.97       154
+   macro avg       0.97      0.97      0.97       154
+weighted avg       0.97      0.97      0.97       154

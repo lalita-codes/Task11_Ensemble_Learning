@@ -1,0 +1,11 @@
+Model: Voting
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.96      1.00      0.98        75
+           1       1.00      0.96      0.98        79
+
+    accuracy                           0.98       154
+   macro avg       0.98      0.98      0.98       154
+weighted avg       0.98      0.98      0.98       154
